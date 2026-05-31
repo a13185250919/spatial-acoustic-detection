@@ -1,0 +1,5 @@
+# DashScope API Key
+# 请在下方填入您的 API Key（以 sk- 开头）
+# 获取方式：https://bailian.console.aliyun.com/
+
+sk-7bb6d5b682b94fd482d0bae0910c8188
